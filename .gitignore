@@ -1,0 +1,11 @@
+*.exe
+*.pdb
+*.dll
+logs/
+settings.json
+settings.json.tmp
+settings.json.bak*
+TASK_PROGRESS.md
+GEMINI_REVIEW.md
+__pycache__/
+*.pyc
